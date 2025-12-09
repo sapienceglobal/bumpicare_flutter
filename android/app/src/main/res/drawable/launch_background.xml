@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Remove splash screen - just show white background -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Solid white background -->
+    <item android:drawable="@android:color/white" />
+    
+    <!-- Remove the <item> tag that has android:bitmap pointing to your splash image -->
+</layer-list>
